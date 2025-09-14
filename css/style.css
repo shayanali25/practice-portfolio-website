@@ -1,0 +1,55 @@
+
+:root{
+  /* --primary: #0d6efd; customize Bootstrap primary */
+  --primary: #3341b2;
+  --accent: #6610f2;
+
+}
+
+/* Override some Bootstrap variables and add custom theme */
+.navbar.bg-primary{ background-color: var(--primary) !important; }
+.btn-primary{ background-color: var(--primary); border-color: var(--primary); }
+.btn-outline-light{ color: #fff; border-color: rgba(255,255,255,.6); }
+
+
+/* body{
+  background: #e53302;
+background: linear-gradient(135deg, rgba(229, 51, 2, 1) 0%, rgba(139, 92, 246, 1) 84%);
+}  */
+
+
+.bg-custom{
+  background-color: var(--primary);
+}
+
+.navbar-brand{
+  font-family: 'Open-Sans', sans-serif;
+  font-weight: 700;
+}
+
+
+.nav-link{
+  font-family: 'Open-Sans', sans-serif;
+  color: white;
+  margin: 0 20px;
+}
+
+/* Hero styling */
+.hero-section{ padding-top:120px; padding-bottom:60px; background: linear-gradient(135deg, rgba(13,110,253,0.08), rgba(102,16,242,0.04)); }
+.profile-img{ border: 6px solid rgba(255,255,255,0.08); }
+
+/* Card hover */
+.project-card{ transition: transform .25s ease, box-shadow .25s ease; }
+.project-card:hover{ transform: translateY(-6px); box-shadow: 0 10px 25px rgba(13,110,253,0.12); }
+
+/* Button hover */
+.btn:hover{ transform: translateY(-2px); }
+
+/* Smooth scroll behaviour for anchor links (backstop) */
+html{ scroll-behavior: smooth; }
+
+/* Back to top button */
+#backToTop{ position: fixed; right: 18px; bottom: 18px; display: none; border-radius: 50%; width:48px; height:48px; }
+
+/* Responsive tweaks */
+@media (max-width: 767px){ .hero-section{ padding-top:100px; } }
