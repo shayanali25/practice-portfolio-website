@@ -40,10 +40,10 @@ background: linear-gradient(135deg, rgba(229, 51, 2, 1) 0%, rgba(139, 92, 246, 1
 
 /* Card hover */
 .project-card{ transition: transform .25s ease, box-shadow .25s ease; }
-.project-card:hover{ transform: translateY(-6px); box-shadow: 0 10px 25px rgba(13,110,253,0.12); }
+.project-card:hover{ transform: scale(1.03); box-shadow: 0 10px 25px rgba(13,110,253,0.12); }
 
 /* Button hover */
-.btn:hover{ transform: translateY(-2px); }
+.btn:hover{ transform: scale(1.01);}
 
 /* Smooth scroll behaviour for anchor links (backstop) */
 html{ scroll-behavior: smooth; }
